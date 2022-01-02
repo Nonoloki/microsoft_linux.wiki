@@ -9,7 +9,7 @@ sudo apt -y update && sudo apt install -y cpu-checker
 sudo apt install -y qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager
 
 ## Adding your user for qemu and libvirt groups
-sudo usermod -aG libvirt $USER
-sudo usermod -aG libvirt-qemu $USER
-sudo usermod -aG kvm $USER
+sudo usermod -aG libvirt $USER && sudo usermod -aG libvirt-qemu $USER && sudo usermod -aG kvm $USER
+
+
 
