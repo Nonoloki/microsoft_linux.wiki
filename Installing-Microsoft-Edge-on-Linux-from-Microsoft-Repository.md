@@ -14,4 +14,4 @@ sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/edge sta
 sudo rm microsoft.gpg
 
 ## Installing Edge Stable
-sudo apt update && sudo apt -y install microsoft-edge-stable
+sudo apt -y update && sudo apt -y install microsoft-edge-stable
